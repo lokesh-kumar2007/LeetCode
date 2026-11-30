@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0011-container-with-most-water) |
 | [0682-baseball-game](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0739-daily-temperatures) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -53,4 +54,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
