@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0011-container-with-most-water) |
+| [0160-intersection-of-two-linked-lists](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 ## Greedy
 |  |
 | ------- |
@@ -67,11 +68,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0706-design-hashmap](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0706-design-hashmap) |
 ## Linked List
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0706-design-hashmap](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
