@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0706-design-hashmap) |
 | [0739-daily-temperatures](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0739-daily-temperatures) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1512-number-of-good-pairs](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/lokesh-kumar2007/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2090-k-radius-subarray-averages](https://github.com/lokesh-kumar2007/LeetCode/tree/master/2090-k-radius-subarray-averages) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0706-design-hashmap](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0706-design-hashmap) |
+| [1512-number-of-good-pairs](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/lokesh-kumar2007/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Linked List
 |  |
@@ -107,4 +109,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [2090-k-radius-subarray-averages](https://github.com/lokesh-kumar2007/LeetCode/tree/master/2090-k-radius-subarray-averages) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/lokesh-kumar2007/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+## Math
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1512-number-of-good-pairs) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
