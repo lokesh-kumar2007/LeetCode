@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0029-divide-two-integers) |
 | [1512-number-of-good-pairs](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1512-number-of-good-pairs) |
 ## Counting
