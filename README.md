@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0013-roman-to-integer) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0013-roman-to-integer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0706-design-hashmap](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0706-design-hashmap) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/lokesh-kumar2007/LeetCode/tree/master/0029-divide-two-integers) |
 | [1512-number-of-good-pairs](https://github.com/lokesh-kumar2007/LeetCode/tree/master/1512-number-of-good-pairs) |
 ## Counting
